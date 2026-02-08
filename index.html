@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEMYORÁ — Fashion Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0b0b0b;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 60px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 3px;
+  font-size: 22px;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.btn {
+  padding: 8px 22px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 90vh;
+}
+
+.hero-image {
+  background: url("https://images.unsplash.com/photo-1520975693416-35a1d9b2c4c3") center/cover no-repeat;
+}
+
+.hero-text {
+  padding: 120px 80px;
+}
+
+.hero-text h2 {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #aaa;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin: 16px 0;
+}
+
+.hero-text p {
+  max-width: 420px;
+  color: #ccc;
+  margin-bottom: 32px;
+}
+
+.btn-outline {
+  padding: 10px 30px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* STORY */
+.story {
+  padding: 80px 60px;
+}
+
+.story h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 40px 60px;
+}
+
+.card {
+  background: #111;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #161616;
+  border: 1px solid #fff;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text {
+    padding: 80px 40px;
+  }
+
+  .services {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">ICONI</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Portfolio</a>
+    <a href="#">Services</a>
+    <a href="#">Pages</a>
+    <button class="btn">Book Now</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-image"></div>
+  <div class="hero-text">
+    <h2>HELLO!</h2>
+    <h1>I'M DEMYORÁ</h1>
+    <p>
+      A modern modest fashion brand that blends elegance, comfort, and confidence
+      into every design.
+    </p>
+    <button class="btn-outline">Contact Me</button>
+  </div>
+</section>
+
+<section class="story">
+  <h2>I TELL THE STORY OF STYLE.</h2>
+  <p>
+    Fashion is not just clothing, it’s a language of identity and expression.
+  </p>
+</section>
+
+<section class="services">
+  <div class="card">
+    <h3>MODEST WEAR</h3>
+    <p>Elegant outfits for everyday and occasions.</p>
+  </div>
+  <div class="card">
+    <h3>PREMIUM FABRIC</h3>
+    <p>Carefully selected materials with comfort.</p>
+  </div>
+  <div class="card">
+    <h3>CUSTOM ORDER</h3>
+    <p>Tailored design that fits your character.</p>
+  </div>
+  <div class="card">
+    <h3>LOOKBOOK</h3>
+    <p>Visual storytelling through fashion.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+  <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b">
+  <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+</section>
+
+<footer>
+  © 2026 DEMYORÁ. All Rights Reserved.
+</footer>
+
+<script>
+/* JS INTERACTION */
+document.querySelectorAll('.btn, .btn-outline').forEach(btn => {
+  btn.addEventListener('mouseenter', () => {
+    btn.style.background = '#fff';
+    btn.style.color = '#000';
+  });
+
+  btn.addEventListener('mouseleave', () => {
+    btn.style.background = 'transparent';
+    btn.style.color = '#fff';
+  });
+});
+</script>
+
+</body>
+</html>
